@@ -1,10 +1,10 @@
 package com.rfsyhmmm.hrapp;
 
 public class Department {
-    String name;
-    int capacity = 10;
-    Employee[] employees;
-    int employeeCount = 0;
+    private String name;
+    private int capacity = 10;
+    private Employee[] employees;
+    private int employeeCount = 0;
 
     public Department(){
         this.employees = new Employee[this.capacity];

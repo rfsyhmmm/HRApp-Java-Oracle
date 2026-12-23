@@ -2,7 +2,6 @@ package com.rfsyhmmm.hrapp;
 
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-import java.util.Arrays;
 
 @SpringBootApplication
 public class HrApp {
